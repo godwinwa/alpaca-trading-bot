@@ -1,0 +1,27 @@
+# Environment variables (IMPORTANT - keeps API keys private)
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+trading_env/
+
+# Logs
+*.log
+trading_bot.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
